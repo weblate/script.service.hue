@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "POT-Creation-Date: \n"
-"PO-Revision-Date: 2022-08-15 22:34+0000\n"
+"PO-Revision-Date: 2026-12-13 19:18+0000\n"
 "Last-Translator: Xean <xeanhort007@gmail.com>\n"
 "Language-Team: Catalan (Spain) <https://kodi.weblate.cloud/projects/kodi-add-ons-scripts/script-service-hue/ca_es/>\n"
 "Language: ca_es\n"
@@ -14,7 +14,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 4.13\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 msgctxt "Addon Summary"
 msgid "Automate Hue lights with Kodi playback"
@@ -22,11 +22,11 @@ msgstr "Automatitza les llums Hue amb la reproducció de Kodi"
 
 msgctxt "Addon Description"
 msgid "Automate your Hue lights with Kodi. Use scenes configured in the official Hue app. Can use Hue's sunset time to automatically disable the service during daytime and turn on the lights at sunset during playback. Includes Ambilight support."
-msgstr ""
+msgstr "Automatitzeu les llums Hue amb Kodi. Utilitzeu escenes configurades a l'aplicació oficial de Hue. Pot utilitzar l'hora de la posta de sol de Hue per a inhabilitar automàticament el servei durant el dia i encendre les llums a la posta de sol durant la reproducció. Inclou compatibilitat amb Ambilight."
 
 msgctxt "Addon Disclaimer"
 msgid "Requires a Hue Bridge V2 (Square). Ambilight not available on all hardware."
-msgstr ""
+msgstr "Requereix un pont Hue V2 (quadrat). Ambilight no està disponible en tot el maquinari."
 
 msgctxt "#32100"
 msgid "Video Scenes"
@@ -38,15 +38,15 @@ msgstr "Audio Scenes"
 
 msgctxt "#32201"
 msgid "Start/Resume"
-msgstr ""
+msgstr "Inici/represa"
 
 msgctxt "#32202"
 msgid "Pause"
-msgstr ""
+msgstr "Pausa"
 
 msgctxt "#32203"
 msgid "Stop"
-msgstr ""
+msgstr "Aturada"
 
 msgctxt "#30036"
 msgid "Scene:"
@@ -54,15 +54,15 @@ msgstr "Scene:"
 
 msgctxt "#32511"
 msgid "Scene ID"
-msgstr ""
+msgstr "ID de l'escena"
 
 msgctxt "#32512"
 msgid "Select..."
-msgstr ""
+msgstr "Selecciona..."
 
 msgctxt "#30500"
 msgid "Bridge"
-msgstr ""
+msgstr "Pont"
 
 msgctxt "#30501"
 msgid "Discover Hue Bridge / Enter IP"
@@ -70,23 +70,23 @@ msgstr "Discover Hue Bridge / Enter IP"
 
 msgctxt "#30502"
 msgid "Bridge IP"
-msgstr ""
+msgstr "IP del pont"
 
 msgctxt "#30503"
 msgid "Bridge User"
-msgstr ""
+msgstr "Usuari del pont"
 
 msgctxt "#30505"
 msgid "Enable Schedule (24h format)"
-msgstr ""
+msgstr "Habilita la programació (format de 24 h)"
 
 msgctxt "#30506"
 msgid "Start time:"
-msgstr ""
+msgstr "Hora d'inici:"
 
 msgctxt "#30507"
 msgid "End time:"
-msgstr ""
+msgstr "Hora de finalització:"
 
 msgctxt "#30508"
 msgid "Disable during daytime"
@@ -107,45 +107,45 @@ msgstr "Planificació"
 
 msgctxt "#30512"
 msgid "Scenes"
-msgstr ""
+msgstr "Escenes"
 
 msgctxt "#30513"
 msgid "Play Scene Enabled"
-msgstr ""
+msgstr "Escena de reproducció habilitada"
 
 msgctxt "#30514"
 msgid "Pause Scene Enabled"
-msgstr ""
+msgstr "Escena de pausa habilitada"
 
 msgctxt "#30515"
 msgid "Stop Scene Enabled"
-msgstr ""
+msgstr "Escena d'aturada habilitada"
 
 #. If any light in the selected scene is on, ignore the schedule restrictions
 msgctxt "#30516"
 msgid "Disable time check if any light already on"
-msgstr ""
+msgstr "Inhabilita la comprovació horària si ja hi ha alguna llum encesa"
 
 #. If any of the lights in the scene are off, don't activate the related scene
 msgctxt "#30517"
 msgid "Don't enable scene if any light is off"
-msgstr ""
+msgstr "No habilitis l'escena si hi ha alguna llum apagada"
 
 msgctxt "#30521"
 msgid "[B][I]Warning: Not supported on all hardware[/B][/I]"
-msgstr ""
+msgstr "[B][I]Avís: no és compatible amb tot el maquinari[/B][/I]"
 
 msgctxt "#30522"
 msgid "CPU & Hue performance"
-msgstr ""
+msgstr "Rendiment de la CPU i de Hue"
 
 msgctxt "#30523"
 msgid "Ambilight"
-msgstr ""
+msgstr "Ambilight"
 
 msgctxt "#32101"
 msgid "Advanced"
-msgstr ""
+msgstr "Avançat"
 
 msgctxt "#32106"
 msgid "Video Activation Rules"
@@ -153,83 +153,83 @@ msgstr "Video Activation Rules"
 
 msgctxt "#6101"
 msgid "Select Lights"
-msgstr ""
+msgstr "Seleccioneu les llums"
 
 msgctxt "#30520"
 msgid "Enabled"
-msgstr ""
+msgstr "Habilitat"
 
 msgctxt "#9001"
 msgid "Press connect button on Hue bridge"
-msgstr ""
+msgstr "Premeu el botó de connexió del pont Hue"
 
 msgctxt "#30000"
 msgid "Hue Service"
-msgstr ""
+msgstr "Servei Hue"
 
 msgctxt "#30004"
 msgid "Check your bridge and network"
-msgstr ""
+msgstr "Comproveu el pont i la xarxa"
 
 msgctxt "#30006"
 msgid "Hue connected"
-msgstr ""
+msgstr "Hue connectat"
 
 msgctxt "#30008"
 msgid "Bridge not found"
-msgstr ""
+msgstr "No s'ha trobat el pont"
 
 msgctxt "#30010"
 msgid "User not found"
-msgstr ""
+msgstr "No s'ha trobat l'usuari"
 
 msgctxt "#30011"
 msgid "Complete!"
-msgstr ""
+msgstr "Completat!"
 
 msgctxt "#30013"
 msgid "Cancelled"
-msgstr ""
+msgstr "Cancel·lat"
 
 msgctxt "#30015"
 msgid "Select Hue Lights..."
-msgstr ""
+msgstr "Seleccioneu les llums Hue..."
 
 msgctxt "#30017"
 msgid "Found bridge: "
-msgstr ""
+msgstr "Pont trobat: "
 
 msgctxt "#30018"
 msgid "Discover bridge..."
-msgstr ""
+msgstr "Descobreix el pont..."
 
 msgctxt "#30021"
 msgid "Bridge connection failed"
-msgstr ""
+msgstr "Ha fallat la connexió amb el pont"
 
 msgctxt "#30022"
 msgid "Discovery started"
-msgstr ""
+msgstr "S'ha iniciat la detecció"
 
 msgctxt "#30023"
 msgid "Bridge not configured"
-msgstr ""
+msgstr "El pont no està configurat"
 
 msgctxt "#30024"
 msgid "Check Hue Bridge configuration"
-msgstr ""
+msgstr "Comproveu la configuració del pont Hue"
 
 msgctxt "#30034"
 msgid "Cancel"
-msgstr ""
+msgstr "Cancel·la"
 
 msgctxt "#30035"
 msgid "Lights:"
-msgstr ""
+msgstr "Llums:"
 
 msgctxt "#30037"
 msgid "Save"
-msgstr ""
+msgstr "Desa"
 
 msgctxt "#30043"
 msgid "Error"
@@ -237,80 +237,80 @@ msgstr "S'ha produït un error"
 
 msgctxt "#30047"
 msgid "Connection lost. Check settings. Shutting down"
-msgstr ""
+msgstr "S'ha perdut la connexió. Comproveu la configuració. S'està aturant"
 
 msgctxt "#30050"
 msgid "N-UPnP discovery..."
-msgstr ""
+msgstr "Detecció N-UPnP..."
 
 msgctxt "#30005"
 msgid "Searching for bridge..."
-msgstr ""
+msgstr "S'està cercant el pont..."
 
 msgctxt "#30052"
 msgid "Invalid start or end time, schedule disabled"
-msgstr ""
+msgstr "Hora d'inici o de finalització no vàlida, programació inhabilitada"
 
 msgctxt "#30058"
 msgid "Light Names:"
-msgstr ""
+msgstr "Noms de les llums:"
 
 msgctxt "#30065"
 msgid "Update interval (ms)"
-msgstr ""
+msgstr "Interval d'actualització (ms)"
 
 msgctxt "#30066"
 msgid "Hue transition time (ms)"
-msgstr ""
+msgstr "Temps de transició de Hue (ms)"
 
 msgctxt "#30067"
 msgid "Frame capture size"
-msgstr ""
+msgstr "Mida de captura de fotogrames"
 
 msgctxt "#30068"
 msgid "Show Hue bridge capacity errors"
-msgstr ""
+msgstr "Mostra els errors de capacitat del pont Hue"
 
 #. Minimum duration of the media before activating light scene
 msgctxt "#30800"
 msgid "Minimum duration (Minutes)"
-msgstr ""
+msgstr "Durada mínima (minuts)"
 
 msgctxt "#30801"
 msgid "Enable for Movies"
-msgstr ""
+msgstr "Habilita per a pel·lícules"
 
 msgctxt "#30802"
 msgid "Enable for TV episodes"
-msgstr ""
+msgstr "Habilita per a episodis de sèries"
 
 msgctxt "#30803"
 msgid "Enable for music videos"
-msgstr ""
+msgstr "Habilita per a vídeos musicals"
 
 msgctxt "#30804"
 msgid "Enable for other videos (Discs)"
-msgstr ""
+msgstr "Habilita per a altres vídeos (discs)"
 
 msgctxt "#30805"
 msgid "Enable for live TV"
-msgstr ""
+msgstr "Habilita per a la TV en directe"
 
 msgctxt "#30809"
 msgid "Saturation"
-msgstr ""
+msgstr "Saturació"
 
 msgctxt "#30810"
 msgid "Minimum Brightness"
-msgstr ""
+msgstr "Brillantor mínima"
 
 msgctxt "#30811"
 msgid "Maximum Brightness"
-msgstr ""
+msgstr "Brillantor màxima"
 
 msgctxt "#30813"
 msgid "Average image processing time:"
-msgstr ""
+msgstr "Temps mitjà de processament d'imatge:"
 
 msgctxt "#30814"
 msgid "On playback stop"
@@ -318,24 +318,24 @@ msgstr "En parar la reproducció"
 
 msgctxt "#30815"
 msgid "Resume light state"
-msgstr ""
+msgstr "Restaura l'estat de les llums"
 
 msgctxt "#30816"
 msgid "Resume transition time (secs.)"
-msgstr ""
+msgstr "Temps de transició de restauració (s)"
 
 msgctxt "#30071"
 msgid "Only colour lights are supported"
-msgstr ""
+msgstr "Només s'admeten llums de color"
 
 #. Old or deperacted bridge firmware or hardware
 msgctxt "#30072"
 msgid "Unsupported Hue Bridge"
-msgstr ""
+msgstr "Pont Hue no compatible"
 
 msgctxt "#30055"
 msgid "Disabled"
-msgstr ""
+msgstr "Inhabilitat"
 
 msgctxt "#30060"
 msgid "Play"
@@ -344,11 +344,11 @@ msgstr "Reprodueix"
 #. Must end with a space, status string is appended
 msgctxt "#30061"
 msgid "Hue Status: "
-msgstr ""
+msgstr "Estat de Hue: "
 
 msgctxt "#30062"
 msgid "Settings"
-msgstr ""
+msgstr "Configuració"
 
 msgctxt "#30063"
 msgid "Disabled by daytime"
@@ -360,168 +360,168 @@ msgstr "ERROR: Scene not found, it may have been deleted"
 
 msgctxt "#30080"
 msgid "The following error occurred:"
-msgstr ""
+msgstr "S'ha produït l'error següent:"
 
 msgctxt "#30081"
 msgid "Automatically report this error?"
-msgstr ""
+msgstr "Voleu informar automàticament d'aquest error?"
 
 msgctxt "#30069"
 msgid "No lights selected for Ambilight."
-msgstr ""
+msgstr "No s'ha seleccionat cap llum per a Ambilight."
 
 msgctxt "#30070"
 msgid "Ok"
-msgstr ""
+msgstr "D'acord"
 
 msgctxt "#30075"
 msgid "Hue Bridge over capacity"
-msgstr ""
+msgstr "S'ha superat la capacitat del pont Hue"
 
 msgctxt "#30076"
 msgid "Network not ready"
-msgstr ""
+msgstr "La xarxa no està a punt"
 
 msgctxt "#30077"
 msgid "The Hue Bridge is over capacity. Increase refresh rate or reduce the number of Ambilights."
-msgstr ""
+msgstr "S'ha superat la capacitat del pont Hue. Augmenteu la freqüència d'actualització o reduïu el nombre de llums Ambilight."
 
 msgctxt "#30078"
 msgid "Bridge not found[CR]Check your bridge and network."
-msgstr ""
+msgstr "No s'ha trobat el pont[CR]Comproveu el pont i la xarxa."
 
 msgctxt "#30082"
 msgid "Press link button on bridge. Waiting for 90 seconds..."
-msgstr ""
+msgstr "Premeu el botó d'enllaç del pont. S'està esperant 90 segons..."
 
 msgctxt "#30083"
 msgid "Unknown"
-msgstr ""
+msgstr "Desconegut"
 
 msgctxt "#30084"
 msgid "User Found![CR]Saving settings..."
-msgstr ""
+msgstr "S'ha trobat l'usuari![CR]S'està desant la configuració..."
 
 msgctxt "#30086"
 msgid "User not found[CR]Check your bridge and network."
-msgstr ""
+msgstr "No s'ha trobat l'usuari[CR]Comproveu el pont i la xarxa."
 
 msgctxt "#30073"
 msgid "Do not show again"
-msgstr ""
+msgstr "No ho tornis a mostrar"
 
 msgctxt "#30001"
 msgid "Hue Bridge V1 (Round) is unsupported. Hue Bridge V2 (Square) is required."
-msgstr ""
+msgstr "El pont Hue V1 (rodó) no és compatible. Cal un pont Hue V2 (quadrat)."
 
 #. For ambilight, different color gamuts are supported. This means the colour gamut could not be fetched and the light is probably not compatible with ambilight.
 msgctxt "#30012"
 msgid "Unknown colour gamut for light:"
-msgstr ""
+msgstr "Gamma de colors desconeguda per a la llum:"
 
 msgctxt "#30016"
 msgid "Report errors"
-msgstr ""
+msgstr "Informa dels errors"
 
 msgctxt "#30020"
 msgid "Never report errors"
-msgstr ""
+msgstr "No informis mai dels errors"
 
 msgctxt "#30032"
 msgid "Hue Service Error"
-msgstr ""
+msgstr "Error del servei Hue"
 
 msgctxt "#30029"
 msgid "Connection Error"
-msgstr ""
+msgstr "Error de connexió"
 
 msgctxt "#30014"
 msgid "Error: Lights incompatible with Ambilight"
-msgstr ""
+msgstr "Error: llums incompatibles amb Ambilight"
 
 msgctxt "#30007"
 msgid "Bridge not found automatically. Please make sure your bridge is up to date and has access to the internet. [CR]Would you like to enter your bridge IP manually?"
-msgstr ""
+msgstr "No s'ha trobat el pont automàticament. Assegureu-vos que el pont està actualitzat i té accés a Internet. [CR]Voleu introduir manualment l'adreça IP del pont?"
 
 msgctxt "#30009"
 msgid "Connecting..."
-msgstr ""
+msgstr "S'està connectant..."
 
 msgctxt "#30019"
 msgid "Bridge outdated. Please update your bridge."
-msgstr ""
+msgstr "El pont no està actualitzat. Actualitzeu-lo."
 
 msgctxt "#30033"
 msgid "Reconnected"
-msgstr ""
+msgstr "Reconnectat"
 
 #. Time at which the service should be disabled in the morning, paired with "Disable during daytime", until sunset
 msgctxt "#31334"
 msgid "Morning disable time:"
-msgstr ""
+msgstr "Hora d'inhabilitació al matí:"
 
 #. Amount of time for the light scene transition to fade in, in seconds.
 msgctxt "#31335"
 msgid "Transition time (seconds):"
-msgstr ""
+msgstr "Temps de transició (segons):"
 
 #. Number of minutes before or after sunset to consider as sunset
 msgctxt "#31336"
 msgid "Sunset Offset:"
-msgstr ""
+msgstr "Desplaçament de la posta de sol:"
 
 #. Help text for sunset offset setting
 msgctxt "#31337"
 msgid "Adjust sunset back or forwards by this many minutes"
-msgstr ""
+msgstr "Avança o endarrereix la posta de sol aquests minuts"
 
 #. Help text for "morning disable time" setting
 msgctxt "#31338"
 msgid "Time at which to disable the service in the morning"
-msgstr ""
+msgstr "Hora a la qual s'inhabilita el servei al matí"
 
 #. Help text for 'Disable during daytime'
 msgctxt "#31339"
 msgid "Disable the service between configured time and sunset"
-msgstr ""
+msgstr "Inhabilita el servei entre l'hora configurada i la posta de sol"
 
 #. Help text for 'activate at sunset'
 msgctxt "#31340"
 msgid "Activate scenes at sunset, during playback"
-msgstr ""
+msgstr "Activa escenes a la posta de sol, durant la reproducció"
 
 msgctxt "#30002"
 msgid "Bridge overloaded, stopping ambilight"
-msgstr ""
+msgstr "El pont està sobrecarregat, s'atura l'ambilight"
 
 msgctxt "#30025"
 msgid "Bridge unauthorized, please reconfigure."
-msgstr ""
+msgstr "El pont no està autoritzat, torneu-lo a configurar."
 
 msgctxt "#30026"
 msgid "Connection failed, retrying..."
-msgstr ""
+msgstr "Ha fallat la connexió, s'està tornant a provar..."
 
 #. Default status in an empty configuration field; eg. scene/lights are not selected
 msgctxt "#30003"
 msgid "Not selected"
-msgstr ""
+msgstr "No seleccionat"
 
 msgctxt "#30027"
 msgid "ERROR: Light not found, it may have been deleted"
-msgstr ""
+msgstr "ERROR: no s'ha trobat el llum, és possible que s'hagi suprimit"
 
 msgctxt "#30028"
 msgid "Configure Hue Home location to use Sunset time, defaulting to 19:00"
-msgstr ""
+msgstr "Configureu la ubicació de la llar a Hue per utilitzar l'hora de la posta de sol; per defecte, les 19:00"
 
 msgctxt "#30030"
 msgid "Bridge refused light command, stopping ambilight"
-msgstr ""
+msgstr "El pont ha refusat l'ordre del llum, s'atura l'ambilight"
 
 msgctxt "#30031"
 msgid "Bridge refused scene command"
-msgstr ""
+msgstr "El pont ha refusat l'ordre de l'escena"
 
 #~ msgctxt "Addon Description"
 #~ msgid "Automate your Hue lights with Kodi. Create multi-room scenes that run when you Play, Pause or Stop media playback. Create and delete multi-room scenes from add-on settings then select which to apply for different Playback events. Can use Hue's sunrise and sunset times to automatically disable the service during daytime and turn on the lights at sunset during playback. Includes Ambilight support."
