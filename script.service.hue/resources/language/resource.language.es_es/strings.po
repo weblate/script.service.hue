@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "POT-Creation-Date: \n"
-"PO-Revision-Date: 2026-08-28 15:16+0000\n"
+"PO-Revision-Date: 2026-12-20 11:29+0000\n"
 "Last-Translator: Alfonso Cachero <alfonso.cachero@gmail.com>\n"
 "Language-Team: Spanish (Spain) <https://kodi.weblate.cloud/projects/kodi-add-ons-scripts/script-service-hue/es_es/>\n"
 "Language: es_es\n"
@@ -14,7 +14,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.8.1\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 msgctxt "Addon Summary"
 msgid "Automate Hue lights with Kodi playback"
@@ -22,7 +22,7 @@ msgstr "Automatiza las luces Hue con la reproducción de Kodi"
 
 msgctxt "Addon Description"
 msgid "Automate your Hue lights with Kodi. Use scenes configured in the official Hue app. Can use Hue's sunset time to automatically disable the service during daytime and turn on the lights at sunset during playback. Includes Ambilight support."
-msgstr "Automatiza tus luces Hue con Kodi. Utiliza escenas configuradas en la app oficial de Hue. Puede utilizar la hora de puesta de sol de Hue para desactivar automáticamente el servicio durante el día y encender las luces al atardecer durante la reproducción. Incluye soporte para Ambilight."
+msgstr "Permite automatizar las luces Hue con Kodi usando escenas configuradas en la app oficial de Hue. Puede utilizar la hora de puesta de sol de Hue para desactivar automáticamente el servicio durante el día y encender las luces al atardecer durante la reproducción. Incluye soporte para Ambilight."
 
 msgctxt "Addon Disclaimer"
 msgid "Requires a Hue Bridge V2 (Square). Ambilight not available on all hardware."
@@ -30,11 +30,11 @@ msgstr "Requiere un Hue Bridge V2 (cuadrado). Ambilight no está disponible en t
 
 msgctxt "#32100"
 msgid "Video Scenes"
-msgstr "Escenas de vídeo"
+msgstr "Escenas de Vídeo"
 
 msgctxt "#32102"
 msgid "Audio Scenes"
-msgstr "Escenas de sonido"
+msgstr "Escenas de Sonido"
 
 msgctxt "#32201"
 msgid "Start/Resume"
@@ -54,7 +54,7 @@ msgstr "Escena:"
 
 msgctxt "#32511"
 msgid "Scene ID"
-msgstr "ID de escena"
+msgstr "ID de Escena"
 
 msgctxt "#32512"
 msgid "Select..."
@@ -78,7 +78,7 @@ msgstr "Usuario de Bridge"
 
 msgctxt "#30505"
 msgid "Enable Schedule (24h format)"
-msgstr "Activar horario (formato 24h)"
+msgstr "Activar Horario (Formato 24h)"
 
 msgctxt "#30506"
 msgid "Start time:"
@@ -111,15 +111,15 @@ msgstr "Escenas"
 
 msgctxt "#30513"
 msgid "Play Scene Enabled"
-msgstr "Reproducir escena activado"
+msgstr "Reproducir Escena Activado"
 
 msgctxt "#30514"
 msgid "Pause Scene Enabled"
-msgstr "Pausar escena activado"
+msgstr "Pausar Escena Activado"
 
 msgctxt "#30515"
 msgid "Stop Scene Enabled"
-msgstr "Detener escena activado"
+msgstr "Detener Escena Activado"
 
 #. If any light in the selected scene is on, ignore the schedule restrictions
 msgctxt "#30516"
@@ -149,11 +149,11 @@ msgstr "Avanzado"
 
 msgctxt "#32106"
 msgid "Video Activation Rules"
-msgstr "Reglas de activación de vídeo"
+msgstr "Reglas de Activación de Vídeo"
 
 msgctxt "#6101"
 msgid "Select Lights"
-msgstr "Seleccionar luces"
+msgstr "Seleccionar Luces"
 
 msgctxt "#30520"
 msgid "Enabled"
@@ -161,7 +161,7 @@ msgstr "Activado"
 
 msgctxt "#9001"
 msgid "Press connect button on Hue bridge"
-msgstr "Pulse el botón de conexión del Hue bridge"
+msgstr "Pulsar el botón de conexión del Hue bridge"
 
 msgctxt "#30000"
 msgid "Hue Service"
@@ -253,7 +253,7 @@ msgstr "Hora de inicio o fin no válida, programación desactivada"
 
 msgctxt "#30058"
 msgid "Light Names:"
-msgstr "Nombres de luz:"
+msgstr "Nombres de Luz:"
 
 msgctxt "#30065"
 msgid "Update interval (ms)"
@@ -278,7 +278,7 @@ msgstr "Duración mínima (minutos)"
 
 msgctxt "#30801"
 msgid "Enable for Movies"
-msgstr "Activar para películas"
+msgstr "Activar para Películas"
 
 msgctxt "#30802"
 msgid "Enable for TV episodes"
@@ -302,11 +302,11 @@ msgstr "Saturación"
 
 msgctxt "#30810"
 msgid "Minimum Brightness"
-msgstr "Brillo mínimo"
+msgstr "Brillo Mínimo"
 
 msgctxt "#30811"
 msgid "Maximum Brightness"
-msgstr "Brillo máximo"
+msgstr "Brillo Máximo"
 
 msgctxt "#30813"
 msgid "Average image processing time:"
@@ -331,7 +331,7 @@ msgstr "Solo se admiten luces de color"
 #. Old or deperacted bridge firmware or hardware
 msgctxt "#30072"
 msgid "Unsupported Hue Bridge"
-msgstr "Hue Bridge no compatible"
+msgstr "Hue Bridge No Compatible"
 
 msgctxt "#30055"
 msgid "Disabled"
@@ -392,7 +392,7 @@ msgstr "Bridge no encontrado[CR]Comprobar el bridge y la red."
 
 msgctxt "#30082"
 msgid "Press link button on bridge. Waiting for 90 seconds..."
-msgstr "Pulse el botón de enlace en el bridge. Esperando 90 segundos..."
+msgstr "Pulsar el botón de enlace en el bridge. Esperando 90 segundos..."
 
 msgctxt "#30083"
 msgid "Unknown"
@@ -429,11 +429,11 @@ msgstr "No informar nunca de los errores"
 
 msgctxt "#30032"
 msgid "Hue Service Error"
-msgstr "Error del servicio Hue"
+msgstr "Error del Servicio Hue"
 
 msgctxt "#30029"
 msgid "Connection Error"
-msgstr "Error de conexión"
+msgstr "Error de Conexión"
 
 msgctxt "#30014"
 msgid "Error: Lights incompatible with Ambilight"
@@ -441,7 +441,7 @@ msgstr "Error: Luces incompatibles con Ambilight"
 
 msgctxt "#30007"
 msgid "Bridge not found automatically. Please make sure your bridge is up to date and has access to the internet. [CR]Would you like to enter your bridge IP manually?"
-msgstr "Bridge no encontrado automáticamente. Por favor, asegúrese de que su bridge está actualizado y tiene acceso a internet.[CR]¿Desea introducir manualmente la IP de su bridge?"
+msgstr "Bridge no encontrado automáticamente. Asegurarse de que el bridge está actualizado y tiene acceso a internet.[CR]¿Introducir manualmente la IP del bridge?"
 
 msgctxt "#30009"
 msgid "Connecting..."
@@ -449,7 +449,7 @@ msgstr "Conectando..."
 
 msgctxt "#30019"
 msgid "Bridge outdated. Please update your bridge."
-msgstr "Bridge obsoleto. Por favor, actualice su bridge."
+msgstr "Bridge obsoleto. Actualizar el bridge."
 
 msgctxt "#30033"
 msgid "Reconnected"
@@ -468,7 +468,7 @@ msgstr "Tiempo de transición (segundos):"
 #. Number of minutes before or after sunset to consider as sunset
 msgctxt "#31336"
 msgid "Sunset Offset:"
-msgstr "Compensación al atardecer:"
+msgstr "Compensación al Atardecer:"
 
 #. Help text for sunset offset setting
 msgctxt "#31337"
@@ -483,12 +483,12 @@ msgstr "Hora a la que se desactiva el servicio por la mañana"
 #. Help text for 'Disable during daytime'
 msgctxt "#31339"
 msgid "Disable the service between configured time and sunset"
-msgstr "Desactiva el servicio entre la hora configurada y el atardecer"
+msgstr "Desactivar el servicio entre la hora configurada y el atardecer"
 
 #. Help text for 'activate at sunset'
 msgctxt "#31340"
 msgid "Activate scenes at sunset, during playback"
-msgstr "Activa escenas al atardecer, durante la reproducción"
+msgstr "Activar escenas al atardecer, durante la reproducción"
 
 msgctxt "#30002"
 msgid "Bridge overloaded, stopping ambilight"
@@ -513,7 +513,7 @@ msgstr "ERROR: Luz no encontrada, puede haber sido borrada"
 
 msgctxt "#30028"
 msgid "Configure Hue Home location to use Sunset time, defaulting to 19:00"
-msgstr "Configura la ubicación de Hue Home para que utilice la hora del atardecer, por defecto a las 19:00"
+msgstr "Configurar la ubicación de Hue Home para usar la hora del atardecer; por defecto, las 19:00"
 
 msgctxt "#30030"
 msgid "Bridge refused light command, stopping ambilight"
